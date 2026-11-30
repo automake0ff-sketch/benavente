@@ -31,14 +31,21 @@ export const Navbar: React.FC<NavbarProps> = ({ config }) => {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
-          {/* Logo Tipográfico */}
-          <Link href="/" className="group flex flex-col items-start focus:outline-none">
-            <span className="font-serif tracking-[0.25em] text-xl sm:text-2xl font-bold text-[#344536] group-hover:text-[#B96F51] transition-colors uppercase">
-              {config.name.replace(' Gastrobar', '')}
-            </span>
-            <span className="text-[10px] sm:text-xs tracking-[0.35em] text-[#89957C] font-semibold uppercase -mt-0.5">
-              {config.subtitle || 'GASTROBAR'}
-            </span>
+          {/* Logo Tipográfico y Oficial */}
+          <Link href="/" className="group flex items-center gap-2.5 focus:outline-none">
+            <img
+              src="/images/brand/logo-benavente.png"
+              alt="Logo Benavente Gastrobar"
+              className="h-9 sm:h-10 w-auto object-contain transition-transform group-hover:scale-105"
+            />
+            <div className="flex flex-col items-start">
+              <span className="font-serif tracking-[0.25em] text-lg sm:text-2xl font-bold text-[#344536] group-hover:text-[#B96F51] transition-colors uppercase leading-none">
+                BENAVENTE
+              </span>
+              <span className="text-[9px] sm:text-xs tracking-[0.35em] text-[#89957C] font-semibold uppercase mt-0.5">
+                {config.subtitle || 'GASTROBAR'}
+              </span>
+            </div>
           </Link>
 
           {/* Enlaces de escritorio */}

@@ -535,9 +535,9 @@ export default function AdminPage() {
                       id: 'plato_' + Date.now(),
                       name: '',
                       description: '',
-                      category: 'Para empezar',
+                      category: 'Preliminares',
                       price: null,
-                      image: 'https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=800&auto=format&fit=crop',
+                      image: '/images/dishes/croquetas-canallas.jpg',
                       allergens: [],
                       available: true,
                       featured: false,
@@ -584,7 +584,7 @@ export default function AdminPage() {
                     <div>
                       <label className="block font-bold text-[#344536] mb-1">Categoría</label>
                       <select
-                        value={editingItem?.category || 'Para empezar'}
+                        value={editingItem?.category || 'Preliminares'}
                         onChange={(e) => setEditingItem(prev => prev ? { ...prev, category: e.target.value } : null)}
                         className="w-full p-2.5 rounded-lg border border-[#89957C]/30 bg-white"
                       >

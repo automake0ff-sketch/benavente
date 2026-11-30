@@ -51,13 +51,20 @@ export default function CartaPage() {
             <span className="hidden sm:inline">Volver</span>
           </Link>
 
-          <div className="flex flex-col items-center">
-            <span className="font-serif text-base font-bold text-[#344536] tracking-widest uppercase leading-none">
-              Benavente
-            </span>
-            <span className="text-[9px] font-semibold uppercase tracking-[0.25em] text-[#89957C]">
-              Gastrobar · Carta Digital
-            </span>
+          <div className="flex items-center gap-2">
+            <img
+              src="/images/brand/logo-benavente.png"
+              alt="Logo Benavente"
+              className="h-8 w-auto object-contain"
+            />
+            <div className="flex flex-col items-start">
+              <span className="font-serif text-base font-bold text-[#344536] tracking-widest uppercase leading-none">
+                Benavente
+              </span>
+              <span className="text-[9px] font-semibold uppercase tracking-[0.25em] text-[#89957C]">
+                Gastrobar · Carta Digital
+              </span>
+            </div>
           </div>
 
           <Link

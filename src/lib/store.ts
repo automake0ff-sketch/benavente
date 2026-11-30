@@ -2,10 +2,10 @@ import { MenuItem, GastroSpecialty, RestaurantConfig, ReservationSubmission } fr
 import { INITIAL_CONFIG, INITIAL_MENU_ITEMS, INITIAL_SPECIALTIES } from '@/data/initialData';
 
 const STORAGE_KEYS = {
-  CONFIG: 'benavente_demo_config_v2',
-  MENU: 'benavente_demo_menu_v2',
-  SPECIALTIES: 'benavente_demo_specialties_v2',
-  RESERVATIONS: 'benavente_demo_reservations_v2',
+  CONFIG: 'benavente_demo_config_v3',
+  MENU: 'benavente_demo_menu_v3',
+  SPECIALTIES: 'benavente_demo_specialties_v3',
+  RESERVATIONS: 'benavente_demo_reservations_v3',
 };
 
 // Custom event para sincronización reactiva inmediata entre pestañas/vistas
