@@ -65,13 +65,33 @@
 .scrollbar-none::-webkit-scrollbar { display: none; }
 .scrollbar-none { -ms-overflow-style: none; scrollbar-width: none; }
 
-/* Animaciones de entrada suaves */
+/* Animaciones de entrada y zoom lento cinematográfico */
 @keyframes fadeInUp {
   from { opacity: 0; transform: translateY(20px); }
   to   { opacity: 1; transform: translateY(0); }
 }
+@keyframes slowAmbientZoom {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.06); }
+  100% { transform: scale(1); }
+}
+
 .animate-fade-in-up {
   animation: fadeInUp 0.6s ease-out both;
+}
+.animate-slow-zoom {
+  animation: slowAmbientZoom 26s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-fade-in-up,
+  .animate-slow-zoom,
+  .animate-bounce {
+    animation: none !important;
+  }
 }
 
 /* Line-clamp utilities */

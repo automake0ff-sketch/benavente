@@ -2,21 +2,29 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Benavente Gastrobar — La tradición tiene otro sabor",
-  description: "Gastrobar en Sevilla. Cocina andaluza tradicional con toques creativos, tapas para compartir y una propuesta gastronómica con personalidad. Consulta nuestra carta digital.",
-  keywords: ["Benavente Gastrobar", "Gastrobar Sevilla", "Tapas Sevilla", "Carta Digital", "Cocina Andaluza", "Restaurante Sevilla Este"],
-  metadataBase: new URL("https://benavente2.vercel.app"),
+  title: "Benavente Gastrobar | Sevilla Este — La tradición tiene otro sabor",
+  description: "Benavente Gastrobar en Sevilla Este (Av. de las Ciencias, 22). Cocina tradicional andaluza con personalidad y un punto canalla. Consulta nuestra carta digital.",
+  keywords: ["Benavente Gastrobar", "Gastrobar Sevilla Este", "Tapas Sevilla", "Carta Digital", "Cocina Andaluza", "Avenida de las Ciencias"],
+  metadataBase: new URL("https://benaventesevillaeste.vercel.app"),
   icons: {
     icon: "/favicon.svg",
     shortcut: "/favicon.svg",
   },
   openGraph: {
     title: "Benavente Gastrobar — La tradición tiene otro sabor",
-    description: "Cocina con personalidad, platos para compartir y ese punto canalla que hace volver. Carta digital interactiva.",
-    url: "https://benavente2.vercel.app/",
+    description: "Cocina con personalidad, platos para compartir y ese punto canalla que hace volver. Sevilla Este.",
+    url: "https://benaventesevillaeste.vercel.app/",
     siteName: "Benavente Gastrobar",
     locale: "es_ES",
     type: "website",
+    images: [
+      {
+        url: "/images/restaurant/hero-benavente.jpg",
+        width: 1440,
+        height: 900,
+        alt: "Benavente Gastrobar — Sevilla Este",
+      },
+    ],
   },
   robots: {
     index: true,

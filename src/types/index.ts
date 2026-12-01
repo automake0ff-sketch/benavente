@@ -1,4 +1,5 @@
 export type VerificationStatus = 'verified' | 'pending' | 'unavailable';
+export type PhotoStatus = 'real' | 'editorial' | 'pending';
 
 export interface MenuItem {
   id: string;
@@ -7,7 +8,8 @@ export interface MenuItem {
   category: string;
   price: number | null; // null si no está confirmado
   price_display?: string; // Ej: "Consultar precio" si es provisional
-  image: string;
+  image: string; // Ruta local verificada o vacío si falta fotografía real del plato
+  photo_status?: PhotoStatus;
   allergens: string[]; // Sólo los comprobados o vacíos con nota de consulta en sala
   available: boolean;
   featured: boolean;
@@ -52,6 +54,13 @@ export interface RestaurantConfig {
   hero_image: string;
   about_image_1: string;
   about_image_2: string;
+  // Configuración editable de la sección protagonista 3D
+  protagonist_label?: string;
+  protagonist_title?: string;
+  protagonist_description?: string;
+  protagonist_cta?: string;
+  protagonist_image?: string;
+  protagonist_note?: string;
   is_phone_verified: boolean;
   is_address_verified: boolean;
   is_hours_verified: boolean;
